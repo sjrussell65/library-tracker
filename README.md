@@ -1,2 +1,2 @@
 # library-tracker
-A simple logger for workouts
+A simple library tracker
